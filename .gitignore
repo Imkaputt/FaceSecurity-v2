@@ -4,6 +4,7 @@ __pycache__/
 runs/
 database/
 logs/
+face_landmarker.task
 
 
 
